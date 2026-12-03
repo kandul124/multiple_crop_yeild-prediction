@@ -1,0 +1,13 @@
+Model,Crop,RMSE,MAE,R2
+Baseline (district mean),Rice,0.357,0.278,0.046
+Jharkhand-only model,Rice,0.326,0.257,0.207
+Jharkhand+Bihar model,Rice,0.363,0.3,0.014
+Baseline (district mean),Wheat,0.31,0.25,0.228
+Jharkhand-only model,Wheat,0.283,0.217,0.358
+Jharkhand+Bihar model,Wheat,0.38,0.303,-0.162
+Baseline (district mean),Maize,0.606,0.387,-0.225
+Jharkhand-only model,Maize,0.597,0.398,-0.191
+Jharkhand+Bihar model,Maize,0.644,0.449,-0.384
+Baseline (district mean),Gram,0.271,0.195,-0.103
+Jharkhand-only model,Gram,0.277,0.209,-0.15
+Jharkhand+Bihar model,Gram,0.28,0.207,-0.178
