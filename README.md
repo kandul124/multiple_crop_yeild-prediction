@@ -67,7 +67,6 @@ pip install -r requirements.txt
 streamlit run app_simple.py
 ```
 
-`Rice.joblib` and `Wheat.joblib` must be in the same folder as `app_simple.py` (or in a `models` folder).
 
 ## Repository contents
 
